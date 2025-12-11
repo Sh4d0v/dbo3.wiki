@@ -11,4 +11,58 @@
    * [Reporting errors and issues](https://github.com/Sh4d0v/dbo3/wiki/Reporting-errors-and-issues)
 * [Supported Platforms](https://github.com/Sh4d0v/dbo3/wiki/Supported-platforms)
 
-# Other
+# Getting Started
+* [Downloading Intersect](https://github.com/Sh4d0v/dbo3/wiki/Downloading-Intersect)
+* [Setup](https://github.com/Sh4d0v/dbo3/wiki/Setup)
+* 📌 [List of add-ons & guides](https://github.com/Sh4d0v/dbo3/wiki/List-of-Addons-and-Guides)
+* 🎞️ [List of videos](https://github.com/Sh4d0v/dbo3/wiki/List-of-Videos)
+
+# Server
+* [Overview](https://github.com/Sh4d0v/dbo3/wiki/Server-Overview)
+* Setup server
+* Port Forwarding
+* Config file (config.json)
+* [Database](https://github.com/Sh4d0v/dbo3/wiki/Database)
+* Security
+* Passwords
+* Web server & CMS
+
+# Editor
+* Overview
+* Editor Login
+* Editor & Client config file
+* Editor functionality
+   * Animations
+   * Classes
+   * Conditions
+   * Items
+   * Mapping
+   * Npcs
+   * Projectiles
+   * Quests
+   * Resources
+   * Shops
+   * Spells
+   * Variables
+   * Time (Day & Night)
+   * World / Map Design
+* Z-Dimensions
+* Map & Tile Sizes
+
+# Client
+* Overview
+* Special character support
+* Custom fonts
+* Translation
+
+# Events
+* Introduction
+* Common Events
+* Event Commands
+* Chat Commands
+* Examples & Guides
+
+# Manage your game
+* Distribution
+* Auto Updater
+* Upgrading
