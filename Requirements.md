@@ -1,5 +1,3 @@
-# Requirements
-
 ## Client
 * OS: Windows 10+, OSX 10.10+ (w/Mono), Various Linux Distros (w/Mono)
 * Processor: Intel i3 or Better
