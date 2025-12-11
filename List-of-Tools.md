@@ -1,4 +1,3 @@
----
 Community Tools for Intersect
 ---
 |   | Name                                                                      | Author |
