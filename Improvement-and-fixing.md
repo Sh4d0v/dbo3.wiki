@@ -2,7 +2,7 @@
 
 While confusing for non-developers this essentially creates a cycle where everyone can go their own way while continuing to help each other. The result being that all versions/flavors of Intersect are more performant and stable long-term.
 
-## If you need help, you can:
+## If you need help
 * 🪛 [Ask on the community forum](https://www.ascensiongamedev.com/forum/53-questions-answers/)
 * 🎮 [Talk to other creators on the official Discord](https://discord.gg/qaJ8kRmdKA)
 * 🪲 [Check the list of reported issues](https://github.com/AscensionGameDev/Intersect-Engine/issues)
