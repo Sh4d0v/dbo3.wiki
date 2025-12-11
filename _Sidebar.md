@@ -1,6 +1,6 @@
 <img src="http://www.ascensiongamedev.com/resources/filehost/8dcd9a6999221846b43262b936fb1b88.png" width="180" />
 
-# The beginning
+# The Beginning
 * [Home](https://github.com/Sh4d0v/dbo3/wiki)
 * [Authors](https://github.com/Sh4d0v/dbo3/wiki/Authors)
 * [Introduction](https://github.com/Sh4d0v/dbo3/wiki/Introduction)
