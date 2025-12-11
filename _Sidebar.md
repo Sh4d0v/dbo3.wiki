@@ -13,6 +13,7 @@
 
 # Getting Started
 * [Downloading Intersect](https://github.com/Sh4d0v/dbo3/wiki/Downloading-Intersect)
+* [File Structure](https://github.com/Sh4d0v/dbo3/wiki/File-Structure)
 * [Setup](https://github.com/Sh4d0v/dbo3/wiki/Setup)
 * 📌 [List of add-ons & guides](https://github.com/Sh4d0v/dbo3/wiki/List-of-Addons-and-Guides)
 * 🎞️ [List of videos](https://github.com/Sh4d0v/dbo3/wiki/List-of-Videos)
