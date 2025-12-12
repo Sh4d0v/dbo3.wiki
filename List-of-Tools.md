@@ -23,10 +23,12 @@ Community Tools for Intersect
 Other Tools for Game Development
 ---
 ---
-|   | Name                                                                      | Author |
-|---|---------------------------------------------------------------------------|--------|
-|🎵| [Audacity](http://sourceforge.net/projects/audacity/)                     |        |
-|🎨| [REXPaint](https://www.gridsagegames.com/rexpaint/)                       |        |
-|🎨| [Pyxel Edit](https://pyxeledit.com/index.php)                             |        |
-|🎨| [Pixelator](http://pixelatorapp.com/)                                     |        |
-|🎨| [Piskel](https://www.piskelapp.com/)                                      |        |
+|   | Name                                                                      |
+|---|---------------------------------------------------------------------------|
+|🗄️| [DB Browser for SQLite](https://github.com/sqlitebrowser/sqlitebrowser)   |
+|🗄️| [DBeaver](https://github.com/dbeaver/dbeaver)                             |
+|🎵| [Audacity](http://sourceforge.net/projects/audacity/)                     |
+|🎨| [REXPaint](https://www.gridsagegames.com/rexpaint/)                       |
+|🎨| [Pyxel Edit](https://pyxeledit.com/index.php)                             |
+|🎨| [Pixelator](http://pixelatorapp.com/)                                     |
+|🎨| [Piskel](https://www.piskelapp.com/)                                      |
