@@ -5,6 +5,14 @@
 
 ## Compiling using GitHub Actions `🟢Easy`
 
+### Automated Builds
+
+We use [GitHub Actions](https://github.com/AscensionGameDev/Intersect-Engine/actions) for building and packaging the latest updates for the engine. Releases with downloadable bundles can be found on the [Releases page on our GitHub repository](https://github.com/AscensionGameDev/Intersect-Engine/releases).
+
+You can also use Actions to compile your solution using to `Intersect-Engine/.github/`
+
+<img width="1015" height="485" alt="image" src="https://github.com/user-attachments/assets/84a533fd-db71-48aa-adc6-bfd9c490d415" />
+
 
 ## Compiling using Visual Studio
 
@@ -24,3 +32,15 @@ In order to get started open the `Intersect.sln` file in the Intersect-Engine fo
 
 ### Compiling the project
 In most cases all you should have to do is hit `Build -> Rebuild Solution` at the top of your Visual Studio window and it will fetch all the dependencies for you automatically.
+
+If your build fails, please verify that you have downloaded all of the prerequisites and if a second build attempt doesn’t resolve the errors, please manually run `dotnet restore` in the repository root in a terminal/command line. 
+
+> [!IMPORTANT]
+> If you are on Linux or MacOS and did not run the setup script and you are seeing editor compilation issues, you need to disable the Windows-only editor project (Intersect.Editor).
+
+Your first build will probably fail with errors. This is due to the project downloading the dependencies during a build that a successful build depends on.
+
+The compiled version of Intersect can be found in the `bin` directories of each project. There will be a lot of xml files along side the executables but you should only really care about the .exe and .pdb files for the Client, Editor, and Server for now.
+
+> [!WARNING]
+> Please note, if you want to run your client or editor using the debugger you will need to [download and place the appropriate assets](https://github.com/AscensionGameDev/Intersect-Assets) in the `/assets/development/client` and `/assets/development/server` directories.
