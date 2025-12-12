@@ -1,17 +1,17 @@
 # Addons:
 
-🌍📦💰🛡️🧰💊🔊🎵🧩🖼️🔍
+|  | Name                         | Author      |
+|--|------------------------------|-------------|
+|🖼️| [Customize Dropped Item Icons](https://www.ascensiongamedev.com/topic/6733-code-customize-dropped-item-icons/) | Smallio_Pro |
+|  |                              |             |
+|  |                              |             |
+|  |                              |             |
+|  |                              |             |
+|  |                              |             |
+|  |                              |             |
+|  |                              |             |
+|  |                              |             |
 
-|  | Name                         | Author      | Link |
-|--|------------------------------|-------------|------|
-|🖼️| Customize Dropped Item Icons | Smallio_Pro |  https://www.ascensiongamedev.com/topic/6733-code-customize-dropped-item-icons/    |
-|  |                              |             |      |
-|  |                              |             |      |
-|  |                              |             |      |
-|  |                              |             |      |
-|  |                              |             |      |
-|  |                              |             |      |
-|  |                              |             |      |
-|  |                              |             |      |
+🌍📦💰🛡️🧰💊🔊🎵🧩🖼️🔍
 
 # Guides:
