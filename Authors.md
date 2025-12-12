@@ -1,4 +1,6 @@
-> Authors list last updated: Feb 14 2025
+> Original file: [AUTHORS.md](https://github.com/AscensionGameDev/Intersect-Engine/blob/main/AUTHORS.md)\
+> Authors list last updated: `Feb 14 2025`
+
 # Authors
 
 [JC Snider](https://github.com/jcsnider)
