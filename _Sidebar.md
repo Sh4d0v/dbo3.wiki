@@ -6,6 +6,7 @@
 * [Introduction](https://github.com/Sh4d0v/dbo3/wiki/Introduction)
 * [Licensing and Cost](https://github.com/Sh4d0v/dbo3/wiki/Licensing-&-Cost)
 * [Code of Conduct](https://github.com/Sh4d0v/dbo3/wiki/Code-of-Conduct)
+* [Contributing](https://github.com/Sh4d0v/dbo3/wiki/Contributing)
 * [Prerequisites](https://github.com/Sh4d0v/dbo3/wiki/Prerequisites)
 * [Requirements](https://github.com/Sh4d0v/dbo3/wiki/Requirements)
 * [Improvement and fixing](https://github.com/Sh4d0v/dbo3/wiki/Improvement-and-fixing)
