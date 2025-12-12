@@ -16,7 +16,7 @@
 * 📙 [Why I hate most of WoW private servers](https://github.com/FrancescoBorzi/why-I-hate-wow-private-servers/blob/master/ENGLISH.md) `Francesco Borzi' aka Shin`
 * 📘 [Exploiting Game Engines For Fun & Profit](https://revuln.com/files/Ferrante_Auriemma_Exploiting_Game_Engines.pdf) `Luigi Auriemma & Donato Ferrante
 `
-* 📗 
-* 📕 
+* 📗 [Building a Massively Multiplayer Online Role - playing games in small scale](https://www.theseus.fi/bitstream/handle/10024/4354/Nevalainen_Timo.pdf;jsessionid=207236E03296150AA6D903737A51EFD2?sequence=1) `Timo Nevalainen`
+* 📕 [Introduction to Server Side Emulation](https://cellframework.sourceforge.net/uploads/Introduction%20to%20Server%20Side%20Emulation.pdf) `Corillian`
 * 📙 
 * 📘 
