@@ -3,5 +3,3 @@
 # Unofficial documentation for Intersect Engine
 
 ### Also check: 📑[Official documentation](https://docs.freemmorpgmaker.com/) • 📡[API Reference](https://docs.freemmorpgmaker.com/en-US/api/v1/) • 📖[Developer Guides](https://docs.freemmorpgmaker.com/en-US/developer/)
-
-wip
