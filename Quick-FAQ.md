@@ -47,3 +47,14 @@ You need to change the value of “Alignments”: “<value>”,
    To the Center Bottom -> "Alignments": "Center,Bottom",
 ```
 </details>
+
+<details>
+<summary>How can I add a splash screen to my game?</summary>
+
+1. Open `config.json` _(\Client and Editor\resources)_
+2. Go to the last line and find `"IntroImages": []`
+3. Add your images that will be in the splash screen in the `images` folder _(Client and Editor\resources\images)_
+4. Copy your images's names between the two `[]` with double quote follow by the image's extension and a `,` between each image\
+          ```Ex. "IntroImages": [] to "IntroImages": ["AGDPresents.png","bg.png","Intersect.png"]```
+5. Save everything
+</details>
