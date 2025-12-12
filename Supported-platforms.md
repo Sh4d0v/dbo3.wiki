@@ -1,5 +1,4 @@
-# Supported platforms
-
+# Platforms
 > [!TIP]
 > _There is a port for the Unity engine that allows compilation for mobile devices. However, this is not a ready-made solution, but rather a curiosity._
 
