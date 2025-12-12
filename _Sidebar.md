@@ -37,7 +37,7 @@
 # Editor
 * [Overview](https://github.com/Sh4d0v/dbo3/wiki/Editor-Overview)
 * Editor Login
-* Editor & Client config file
+* [Editor & Client config file](https://github.com/Sh4d0v/dbo3/wiki/Editor-and-Client-Config-file)
 * Editor functionality
    * Animations
    * Classes
@@ -58,6 +58,7 @@
 
 # Client
 * Overview
+* [Client & Editor config file](https://github.com/Sh4d0v/dbo3/wiki/Editor-and-Client-Config-file)
 * [Special character support](https://github.com/Sh4d0v/dbo3/wiki/Special-character-support)
 * Custom fonts
 * Translation
