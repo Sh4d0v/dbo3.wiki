@@ -7,6 +7,7 @@
 * [[AOG] Alignment System Add On - Gaining/Losing Alignment Points](https://www.ascensiongamedev.com/topic/3826-aog-alignment-system-add-on-gaininglosing-alignment-points/)
 * [[AOG] Making an Intro to your Game [Player start]](https://www.ascensiongamedev.com/topic/3606-aog-making-an-intro-to-your-game-player-start/)
 * [[AOG] Game Story Cutscene Intro System](https://www.ascensiongamedev.com/topic/3824-aog-game-story-cutscene-intro-system-one-off-play-for-new-characters/)
+* [[AOG] Lift System with Events](https://www.ascensiongamedev.com/topic/3815-aog-lift-system-with-events/)
 * [Chest Tutorial [with password]](https://www.ascensiongamedev.com/topic/5308-chest-tutorial-with-password/)
 * [Colored announcement ingame](https://www.ascensiongamedev.com/topic/4655-colored-announcement-ingame-easy-tutorial/)
 * [Faction System](https://www.ascensiongamedev.com/topic/4752-tutorial-faction-system/)
