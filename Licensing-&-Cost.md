@@ -19,7 +19,7 @@ Please see [below](https://github.com/AscensionGameDev/Intersect-Engine/tree/mai
 Intersect as a whole is divided into several different projects, each with their own licenses based on their expected distribution.
 
 > [!NOTE]
->Third-party libraries used by Intersect are under their own licenses. Please refer to those libraries for details on the license they use.
+> Third-party libraries used by Intersect are under their own licenses. Please refer to those libraries for details on the license they use.
 
 | Project                    | License | Read file  |
 |----------------------------|---------|------------|
