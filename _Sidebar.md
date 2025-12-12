@@ -48,7 +48,7 @@
    * Shops
    * Spells
    * Variables
-   * Time (Day & Night)
+   * [Time (Day & Night)](https://github.com/Sh4d0v/dbo3/wiki/Game-Time)
    * World / Map Design
 * Z-Dimensions
 * Map & Tile Sizes
