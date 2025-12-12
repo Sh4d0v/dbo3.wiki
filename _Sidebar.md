@@ -74,7 +74,7 @@
    * [Tutorial in .PDF file](https://github.com/AscensionGameDev/Intersect-Documentation/blob/3777a926025da9188c509cfe4b68149e0099d280/src/content/docs/en-US/events/guides/IntersectEventSystemTutorialbyAgoraphobic.pdf)
 
 # Manage your game
-* Distribution
+* [Distribution](https://github.com/Sh4d0v/dbo3/wiki/Distribution)
 * Auto Updater
 * Upgrading
 
