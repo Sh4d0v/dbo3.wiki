@@ -73,3 +73,20 @@
 * Distribution
 * Auto Updater
 * Upgrading
+
+# API Reference
+* Introduction
+* Getting Started
+* Configuration
+* API Roles
+* Endpoints
+   * Authentication
+   * Server Info
+   * Users
+   * Players
+   * Variables
+   * Chat
+   * Logs
+   * Admin Actions
+   * Game Objects
+* Hash Generators
