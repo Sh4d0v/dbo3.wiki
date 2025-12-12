@@ -13,6 +13,9 @@ If players are unable to connect to your server please [read this topic regardin
 
 ### To ensure that other players can connect, several conditions must be met
 
+> [!Warning]
+> Please note that the process of configuring port forwarding may vary depending on the specific router you are using and its configuration. Therefore, it is recommended to consult the router’s documentation or contact your internet service provider for assistance.
+
 > [!WARNING]
 > You must forward all required ports on your router so that they forward connections to your server. If the server has the address 192.168.0.103, then Port Forwarding or Virtual Servers must be enabled.
 
@@ -39,5 +42,15 @@ If players are unable to connect to your server please [read this topic regardin
 > Please note (if available) any firewalls and other security measures on your network devices. They may block or restrict access to the service in their default configuration.
 
 <img width="224" height="71" alt="image" src="https://github.com/user-attachments/assets/9dd2572c-5b47-45ba-bceb-c57081866540" />
+
+
+## Public IP address from your service provider
+
+> [!CAUTION]
+> 🚩 Most service providers (especially for private customers) do not provide an exclusive public IP address. Your IP address may be shared and point, for example, to your service provider's data center. In my case, I had to purchase an additional public address for my network.
+
+> [!TIP]
+> 📗 If you are unable to run a public IP, you must use other solutions such as VPN or virtual local networks (Hamachi, Radmin, playit.gg, etc.).\
+> You can find these programs in the 🧰[List of Tools](https://github.com/Sh4d0v/dbo3/wiki/List-of-Tools#network-tools).
 
 
