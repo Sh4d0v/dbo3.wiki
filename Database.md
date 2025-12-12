@@ -1,7 +1,6 @@
----
-Server Database
----
+# Server Database
 
+### Configuration
 | Name     | Type   | Example   | Description                                                                                              |
 | -------- | ------ | --------- | -------------------------------------------------------------------------------------------------------- |
 | Type     | string | sqlite    | Configures the type of database the server will connect to. Currently supports **sqlite** and **mysql**. |
@@ -11,3 +10,5 @@ Server Database
 | Username | string |           | Configures the username the server will use to connect to the database. (if applicable)                  |
 | Password | string |           | Configures the password the server will use to connect to the database. (if applicable)                  |
 | LogLevel | string | Error     | Configures the log level to maintain regarding interactions with the database. (Error, Warning, Info)    |
+
+Intersect has two databases, one that stores game data (e.g. items, maps, resources, events) and another that stores all data related to player accounts.
