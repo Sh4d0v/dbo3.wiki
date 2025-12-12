@@ -27,7 +27,7 @@
 * [Overview](https://github.com/Sh4d0v/dbo3/wiki/Server-Overview)
 * Setup server
 * Port Forwarding
-* Config file (config.json)
+* [Config file (config.json)](https://github.com/Sh4d0v/dbo3/wiki/Server-Config-file)
 * [Database](https://github.com/Sh4d0v/dbo3/wiki/Database)
 * [Creating New Packets](https://github.com/Sh4d0v/dbo3/wiki/Creating-New-Packets)
 * Security
