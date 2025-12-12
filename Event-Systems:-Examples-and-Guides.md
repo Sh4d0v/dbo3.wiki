@@ -1,5 +1,6 @@
 # Guides
 * [[Aisen Tutorial] Guild System](https://www.ascensiongamedev.com/topic/4703-aisen-tutorial-guild-system/)
+* [[AOG] Equipment Based Skills](https://www.ascensiongamedev.com/topic/4689-aog-equipment-based-skills/)
 * [[AOG] NPC Summoning](https://www.ascensiongamedev.com/topic/4691-aog-npc-summoning/) + update: [[Tutorial] Updated NPC Summoning](https://www.ascensiongamedev.com/topic/6825-tutorial-updated-npc-summoning/)
 * [[AOG] NPC Kill Counter](https://www.ascensiongamedev.com/topic/4210-aog-npc-kill-counter/)
 * [[AOG] Journal/Tradeskill Book + Alignment System](https://www.ascensiongamedev.com/topic/3823-aog-journaltradeskill-book-alignment-system/)
@@ -11,6 +12,7 @@
 * [Using string variables](https://www.ascensiongamedev.com/topic/4774-tutorial-using-string-variables/)
 * [M.O.C Map Open Chests!](https://www.ascensiongamedev.com/topic/6286-moc-map-open-chests/)
 * [Premium/Membership System](https://www.ascensiongamedev.com/topic/6628-tutorial-premiummembership-system/)
+* [Ranked system](https://www.ascensiongamedev.com/topic/3718-how-to-make-ranked-system-tested/)
 * [Redeem Reward Code System!](https://www.ascensiongamedev.com/topic/6650-free-redeem-reward-code-system/)
 * [S.F.S Sea Fishing System](https://www.ascensiongamedev.com/topic/6289-sfs-sea-fishing-system%C2%A0v02-lastest-version-in-november/)
 * [Simple Puzzle](https://www.ascensiongamedev.com/topic/6312-tutorial-simple-puzzle/)
