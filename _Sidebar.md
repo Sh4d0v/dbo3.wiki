@@ -33,7 +33,7 @@
 * [Web server & CMS](https://github.com/Sh4d0v/dbo3/wiki/Web-server-and-CMS)
 
 # Editor
-* Overview
+* [Overview](https://github.com/Sh4d0v/dbo3/wiki/Editor-Overview)
 * Editor Login
 * Editor & Client config file
 * Editor functionality
