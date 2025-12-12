@@ -21,3 +21,5 @@ You can change the content of the message sent to the player in `\resources\noti
 
 > [!TIP]
 > Don't overload your message with multimedia and photos, or it may end up in spam.
+
+Restart your server. You can test password recovery immediately. If you encounter any problems, check the `logs`.
