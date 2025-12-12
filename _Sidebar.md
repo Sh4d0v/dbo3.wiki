@@ -30,7 +30,7 @@
 * [Config file (config.json)](https://github.com/Sh4d0v/dbo3/wiki/Server-Config-file)
 * [Database](https://github.com/Sh4d0v/dbo3/wiki/Database)
 * [Creating New Packets](https://github.com/Sh4d0v/dbo3/wiki/Creating-New-Packets)
-* Security
+* [Security](https://github.com/Sh4d0v/dbo3/wiki/Server-Security)
 * [Passwords](https://github.com/Sh4d0v/dbo3/wiki/Passwords)
 * [Web server & CMS](https://github.com/Sh4d0v/dbo3/wiki/Web-server-and-CMS)
 
