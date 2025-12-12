@@ -58,3 +58,9 @@ You need to change the value of “Alignments”: “<value>”,
           ```Ex. "IntroImages": [] to "IntroImages": ["AGDPresents.png","bg.png","Intersect.png"]```
 5. Save everything
 </details>
+
+<details>
+<summary>How do I send an announcement to all players?</summary>
+
+* In the console of the running server, type: `announcement “announcement content”`
+</details>
