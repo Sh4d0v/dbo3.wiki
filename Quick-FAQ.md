@@ -64,3 +64,20 @@ You need to change the value of “Alignments”: “<value>”,
 
 * In the console of the running server, type: `announcement “announcement content”`
 </details>
+
+<details>
+<summary>How to fix the position of the logo in the main menu at 2K and 4K resolutions?</summary>
+
+* Open `/resources/gui/layouts/menu/Logo.json`
+
+Change:\
+  `"AlignmentTransform": "0,-180",`\
+to:\
+  `"AlignmentTransform": "0,0",`\
+
+and change:\
+  `"Alignments": "Center",`\
+to:\
+  `"Alignments": "CenterH",`
+* Save
+</details>
