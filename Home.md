@@ -6,3 +6,17 @@
 
 > [!IMPORTANT]
 > This wiki page is not official documentation, but a collection of all information/help related to the Intersect Engine.
+🟢🔵🟣🟠
+### Other resources
+* 🟡 [**Intersect-Assets**](https://github.com/AscensionGameDev/Intersect-Assets)
+   * A complete collection of sprites, tilesets, animations, interface elements, sounds, music, tools and more for creating free 2d mmorpgs using the Intersect game engine.
+* ⚪ [**Intersect-Documentation**](https://github.com/AscensionGameDev/Intersect-Documentation)
+   * Official repository for Intersect engine documentation.
+
+### Useful reading about creating online games/servers
+* 📙 [Why I hate most of WoW private servers](https://github.com/FrancescoBorzi/why-I-hate-wow-private-servers/blob/master/ENGLISH.md) `Francesco Borzi' aka Shin`
+* 📘 
+* 📗 
+* 📕 
+* 📙 
+* 📘 
