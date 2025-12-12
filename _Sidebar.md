@@ -53,7 +53,7 @@
 
 # Client
 * Overview
-* Special character support
+* [Special character support](https://github.com/Sh4d0v/dbo3/wiki/Special-character-support)
 * Custom fonts
 * Translation
 
