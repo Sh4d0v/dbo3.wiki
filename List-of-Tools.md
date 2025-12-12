@@ -1,3 +1,13 @@
+Network Tools
+---
+|   | Name                                                        | Details|
+|---|-------------------------------------------------------------|--------|
+|🌍| [Radmin VPN](https://www.radmin-vpn.com/)                    | Free and easy-to-use software product to create virtual local networks|
+|🌍| [LogMeIn Hamachi](https://www.vpn.net/)                    | Provide remote users with secure access to your private network/LAN|
+|🌍| [Shadowsocks](https://github.com/shadowsocks/shadowsocks-windows)                    | Shadowsocks is a fast tunnel proxy that helps you bypass firewalls|
+|🌍| [FreeLAN](https://github.com/freelan-developers/freelan)                    | A peer-to-peer, secure, easy-to-setup, multi-platform, open-source, highly-configurable VPN software|
+
+
 Community Tools for Intersect
 ---
 |   | Name                                                                      | Author |
@@ -19,9 +29,7 @@ Community Tools for Intersect
 |🎨| [Multi-Purpose Graphic Splitter](https://github.com/AscensionGameDev/Multi-Purpose-Graphic-Splitter)| [jcsnider](https://www.ascensiongamedev.com/profile/1-jcsnider/)|
 |📅| [Class Development](https://www.ascensiongamedev.com/files/file/45-class-development/)| [aidan1982](https://www.ascensiongamedev.com/profile/1952-aidan1982/)|
 
----
 Other Tools for Game Development
----
 ---
 |   | Name                                                                      |
 |---|---------------------------------------------------------------------------|
