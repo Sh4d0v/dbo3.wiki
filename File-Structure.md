@@ -1,6 +1,3 @@
-# File Structure
-
-
 |             📂File/Directory | ✒️Description                                                                                                                                      |
 | -------------------------: | ------------------------------------------------------------------------------------------------------------------------------------------------- |
 |           Intersect (Core) | Shared assembly between the Client, Editor, and Server. Contains class definitions for game objects, configurations, and more.                    |
