@@ -2,7 +2,7 @@
 > Original tutorial: https://www.ascensiongamedev.com/topic/771-replacing-fonts-and-adding-font-characters/
 ---
 
-📦 **MonoGameSetup 3.7.1 Windows Installer:** 💾[(DOWNLOAD)](https://github.com/MonoGame/MonoGame/releases/download/v3.7.1/MonoGameSetup.exe) | 💾[(DOWNLOAD FROM MIRROR)](https://www.ascensiongamedev.com/resources/filehost/240d078be62334f52f118b206d11d41e.zip)
+📦 **MonoGameSetup 3.7.1 Windows Installer:** 💾[Download](https://github.com/MonoGame/MonoGame/releases/download/v3.7.1/MonoGameSetup.exe) | 💾[Download from Mirror](https://www.ascensiongamedev.com/resources/filehost/240d078be62334f52f118b206d11d41e.zip)
 
 📂 **fonts and shaders** 💾[Intersect-Assets/fonts and shaders/](https://github.com/AscensionGameDev/Intersect-Assets/tree/main/fonts%20and%20shaders) | 💾[ZIP](https://github.com/AscensionGameDev/Intersect-Assets/archive/refs/heads/main.zip)
 
