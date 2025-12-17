@@ -33,7 +33,7 @@
 * [Security](https://github.com/Sh4d0v/dbo3/wiki/Server-Security)
 * [Passwords](https://github.com/Sh4d0v/dbo3/wiki/Passwords)
 * [Web server & CMS](https://github.com/Sh4d0v/dbo3/wiki/Web-server-and-CMS)
-   * [Intersect CMS Unleashed](https://github.com/Intersect-Connect/intersect-cms-unleashed)
+   * 🔗[Intersect CMS Unleashed](https://github.com/Intersect-Connect/intersect-cms-unleashed)
       * [Installation](https://github.com/Intersect-Connect/intersect-cms-unleashed/wiki/Installation-guide)
 
 # Editor
