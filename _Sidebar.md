@@ -15,7 +15,7 @@
 * [Quick FAQ](https://github.com/Sh4d0v/dbo3/wiki/Quick-FAQ)
 
 # Getting Started
-* [**Downloading Intersect**](https://github.com/Sh4d0v/dbo3/wiki/Downloading-Intersect)
+* <img src="https://www.svgrepo.com/show/313131/download.svg" width="16"> [**Downloading Intersect**](https://github.com/Sh4d0v/dbo3/wiki/Downloading-Intersect)
 * [File Structure](https://github.com/Sh4d0v/dbo3/wiki/File-Structure)
 * [Setup](https://github.com/Sh4d0v/dbo3/wiki/Setup)
 * [Compiling](https://github.com/Sh4d0v/dbo3/wiki/Compiling)
