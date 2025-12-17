@@ -15,7 +15,7 @@
 * [Quick FAQ](https://github.com/Sh4d0v/dbo3/wiki/Quick-FAQ)
 
 # Getting Started
-* [Downloading Intersect](https://github.com/Sh4d0v/dbo3/wiki/Downloading-Intersect)
+* [**Downloading Intersect**](https://github.com/Sh4d0v/dbo3/wiki/Downloading-Intersect)
 * [File Structure](https://github.com/Sh4d0v/dbo3/wiki/File-Structure)
 * [Setup](https://github.com/Sh4d0v/dbo3/wiki/Setup)
 * [Compiling](https://github.com/Sh4d0v/dbo3/wiki/Compiling)
