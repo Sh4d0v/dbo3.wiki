@@ -84,10 +84,10 @@
 * [Upgrading](https://github.com/Sh4d0v/dbo3/wiki/Upgrading)
 
 # API Reference
-* Introduction
-* Getting Started
-* Configuration
-* API Roles
+* [Introduction](https://github.com/Sh4d0v/dbo3/wiki/API_Introduction)
+* [Getting Started](https://github.com/Sh4d0v/dbo3/wiki/API_Getting_Started)
+* [Configuration](https://github.com/Sh4d0v/dbo3/wiki/API_Configuration)
+* [Roles](https://github.com/Sh4d0v/dbo3/wiki/API_Roles)
 * Endpoints
    * Authentication
    * Server Info
@@ -98,7 +98,7 @@
    * Logs
    * Admin Actions
    * Game Objects
-* Hash Generators
+* 🔗[Hash Generators](https://docs.freemmorpgmaker.com/en-US/api/tools/hash-generators/)
 
 # Source Code
 * Overview
