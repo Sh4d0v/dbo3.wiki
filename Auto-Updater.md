@@ -1,7 +1,8 @@
 ## Creating an Update
 Creating an update is done from the `Tools -> Package Update` menu at the top of the editor.
+
 <img width="180" height="69" alt="image" src="https://github.com/user-attachments/assets/2ff8f129-e4e3-4b71-a7af-ed20befd726d" />
-You can follow along with the instructions in [this clip](https://user-images.githubusercontent.com/1476550/222871468-e0a0c1ef-c4ba-44f9-a685-a9037b3cc0c8.mp4), or follow the [packaging instructions below](https://docs.freemmorpgmaker.com/en-US/deploy/updater/#packaging-instructions)
+You can follow along with the instructions in [this clip](https://user-images.githubusercontent.com/1476550/222871468-e0a0c1ef-c4ba-44f9-a685-a9037b3cc0c8.mp4), or follow the [packaging instructions below](https://github.com/Sh4d0v/dbo3/wiki/Auto-Updater#packaging-instructions)
 
 ### Packaging Instructions
 1. Create 3 directories.
