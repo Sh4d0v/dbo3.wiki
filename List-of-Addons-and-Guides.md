@@ -36,7 +36,23 @@ Legend: `⚠️should be tested` `❔untested` `✅tested/stable`
 ## Guides:
 | | Name                         |
 |--|------------------------------|
+|📖| []() |
+|📖| []() |
+|📖| []() |
 |💭| [Unlock door with key](https://www.ascensiongamedev.com/topic/6993-unlock-door-with-key/) |
+|💭| [Beam Animation System](https://www.ascensiongamedev.com/topic/7026-beam-animation-system/?do=findComment&comment=57304) |
+|💭| [World Building](https://www.ascensiongamedev.com/topic/5897-tutorial-world-building/) |
+|💭| [Telegraph Spell Animations](https://www.ascensiongamedev.com/topic/6934-telegraph-spell-animations/)
+|💭| [How to configure the time in Skill Editor](https://www.ascensiongamedev.com/topic/1802-tutorial-how-to-configure-the-time-in-skill-editor/) |
+|💭| [Using string variables](https://www.ascensiongamedev.com/topic/4774-tutorial-using-string-variables/) |
+|💭| [Unequip item](https://www.ascensiongamedev.com/topic/4773-tutorial-unequip-item/) |
+|💭| [Cooperative Creation](https://www.ascensiongamedev.com/topic/4711-minamoto-tutorial-cooperative-creation/) |
+|💭| [Colored announcement ingame](https://www.ascensiongamedev.com/topic/4655-colored-announcement-ingame-easy-tutorial/) |
+|💭| [Making an Intro to your Game](https://www.ascensiongamedev.com/topic/3606-aog-making-an-intro-to-your-game-player-start/) |
+|💭| [Game Story Cutscene Intro System](https://www.ascensiongamedev.com/topic/3824-aog-game-story-cutscene-intro-system-one-off-play-for-new-characters/) |
+|💭| []() |
+|💭| []() |
+|💭| []() |
 
 ***
 > Also, check [Event System Examples and Guides](https://github.com/Sh4d0v/dbo3/wiki/Event-Systems:-Examples-and-Guides).
