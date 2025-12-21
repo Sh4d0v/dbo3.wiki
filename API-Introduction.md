@@ -4,4 +4,4 @@ We provide the ability to view live server info such as online players, validate
 
 Communicating with the Intersect API is possible with any programming language that can send and receive `HTTP` requests.
 
-[Click here](https://github.com/Sh4d0v/dbo3/wiki/API_Getting_Started) to learn how to setup and enable the API on your server.
+[Click here](https://github.com/Sh4d0v/dbo3/wiki/API-Getting-Started) to learn how to setup and enable the API on your server.
