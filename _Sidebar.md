@@ -64,13 +64,13 @@
 * [Client & Editor config file](https://github.com/Sh4d0v/dbo3/wiki/Editor-and-Client-Config-file)
 * [Special character support](https://github.com/Sh4d0v/dbo3/wiki/Special-character-support)
 * Custom fonts
-* Translation
+* [Translation](https://github.com/Sh4d0v/dbo3/wiki/Special-character-support)
 
 # Events
-* Introduction
-* Common Events
-* Event Commands
-* Chat Commands
+* [Introduction](https://github.com/Sh4d0v/dbo3/wiki/Events-Introduction)
+* [Common Events](https://github.com/Sh4d0v/dbo3/wiki/Common-Events)
+* [Event Commands](https://github.com/Sh4d0v/dbo3/wiki/Event-Commands)
+* [Chat Commands](https://github.com/Sh4d0v/dbo3/wiki/Chat-Commands)
 * [Examples & Guides](https://github.com/Sh4d0v/dbo3/wiki/Event-Systems:-Examples-and-Guides)
 * Intersect Event System Tutorial
    * 🔗[Tutorial in .MD file](https://github.com/Sh4d0v/dbo3/wiki/Intersect-Event-System-Tutorial)
@@ -78,8 +78,8 @@
 
 # Manage your game
 * [Distribution](https://github.com/Sh4d0v/dbo3/wiki/Distribution)
-* Auto Updater
-* Upgrading
+* [Auto Updater](https://github.com/Sh4d0v/dbo3/wiki/Auto-Updater)
+* [Upgrading](https://github.com/Sh4d0v/dbo3/wiki/Upgrading)
 
 # API Reference
 * Introduction
