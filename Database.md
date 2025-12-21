@@ -1,8 +1,8 @@
-> [!WARNING]
-> This article may contain outdated information and needs to be updated.
-# Server Database
+> [!IMPORTANT]
+> This page needs to be updated
+## Server Database
 
-## Configuration
+### Configuration
 | Name     | Type   | Example   | Description                                                                                              |
 | -------- | ------ | --------- | -------------------------------------------------------------------------------------------------------- |
 | Type     | string | sqlite    | Configures the type of database the server will connect to. Currently supports **sqlite** and **mysql**. |
@@ -13,7 +13,7 @@
 | Password | string |           | Configures the password the server will use to connect to the database. (if applicable)                  |
 | LogLevel | string | Error     | Configures the log level to maintain regarding interactions with the database. (Error, Warning, Info)    |
 
-## Database
+### Database
 > [!IMPORTANT]
 > **🗄️Intersect has two databases, one that stores game data (e.g. items, maps, resources, events) and another that stores all data related to player accounts.**
 
@@ -25,7 +25,7 @@ Contexts consist DBSets which end up being tables. DBSets are created from C# Cl
 
 The context classes also define relationships between the tables. You can learn more about that from the Entity Framework Core documentation if interested.
 
-## Database Fields
+### Database Fields
 
 Fields are automatically created from public properties in a class much like Tables are automatically created from Classes within DBSets in a context.
 
@@ -34,7 +34,7 @@ Fields are automatically created from public properties in a class much like Tab
 
 Please note, Entity Framework can only handle basic types (integers, strings, blobs, and references to other classes that exist as a DBSet). Due to these limitations we mark some complex fields as [NotMapped] and then have a secondary string field that converts the complex field to JSON. For an example of this see User.Power and User.PowerJson. Notice how the PowerJson property has a column name property so it is stored in the database in the Power field.
 
-## Adding Fields
+### Adding Fields
 
 In order to add a field to the database create a new public property in a class that is stored within `Entity Framework`. In this example I am going to add a field for each User that tracks their last used IP address.
 
@@ -43,7 +43,7 @@ I added the following property to the User class:
 public string LastUsedIp { get; set; }
 ```
 
-## Creating a Migration
+### Creating a Migration
 
 After making changes to Entity Framework classes you will need to create a migration. In order to create the migration there are several setup steps:
 1. Set your startup project to `Intersect.Server`, and the build type to `NoFody`.<br />
@@ -72,11 +72,11 @@ Now that we’re done change the solution configuration from `NoFody` back to `D
 
 **You will be greeted with the** [migration prompt](https://www.ascensiongamedev.com/resources/filehost/a0eca1c08ed9ad5b5324ef4502cded49.png).
 
-## Migration Limitations
+### Migration Limitations
 
 Due to (current) limitations in Sqlite fields cannot be renamed or removed. We have a few fields that we keep around that are not in use due to these limitations. It is expected that this functionality will someday be available.
 
-## Migrations are one-way
+### Migrations are one-way
 
 > [!CAUTION]
 > Unfortunately migrations are one-way due to limitations above with Sqlite. If users want to uninstall source modifications that alter the database they will have to use external tools to remove the database fields or revert to a backup before the modification was installed.
