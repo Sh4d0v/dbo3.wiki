@@ -29,7 +29,7 @@ Here you can set the conditions it will spawn under. You will use this to create
 
 <img width="335" height="62" alt="image" src="https://github.com/user-attachments/assets/90539b00-0d02-41fe-85e3-6fcb1b9d3d43" />
 
-For a detailed breakdown on these conditions and how to use them, you can refer to the [Conditions List](https://docs.freemmorpgmaker.com/en-US/v0.8.0-beta.121/design/conditions/). These are similar to the [Event Commands](https://github.com/Sh4d0v/dbo3/wiki/Event-Commands) but the way they are selected/applied varies a bit.
+For a detailed breakdown on these conditions and how to use them, you can refer to the [Conditions List](https://github.com/Sh4d0v/dbo3/wiki/Editor-Conditions). These are similar to the [Event Commands](https://github.com/Sh4d0v/dbo3/wiki/Event-Commands) but the way they are selected/applied varies a bit.
 
 ### Trigger
 This is what tells the event that it should be activated.
