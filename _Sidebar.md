@@ -14,6 +14,7 @@
    * [Reporting errors and issues](https://github.com/Sh4d0v/dbo3/wiki/Reporting-errors-and-issues)
 * [Supported Platforms](https://github.com/Sh4d0v/dbo3/wiki/Supported-platforms)
 * [Quick FAQ](https://github.com/Sh4d0v/dbo3/wiki/Quick-FAQ)
+* [Published Games](https://github.com/Sh4d0v/dbo3/wiki/Published-Games)
 
 # Getting Started
 * <img src="https://www.svgrepo.com/show/313131/download.svg" width="16"> [**Downloading Intersect**](https://github.com/Sh4d0v/dbo3/wiki/Downloading-Intersect)
