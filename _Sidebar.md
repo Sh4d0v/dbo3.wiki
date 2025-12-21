@@ -63,8 +63,9 @@
 * Overview
 * [Client & Editor config file](https://github.com/Sh4d0v/dbo3/wiki/Editor-and-Client-Config-file)
 * [Special character support](https://github.com/Sh4d0v/dbo3/wiki/Special-character-support)
-* Custom fonts
-* [Translation](https://github.com/Sh4d0v/dbo3/wiki/Special-character-support)
+* [Custom fonts](https://github.com/Sh4d0v/dbo3/wiki/Custom-Fonts)
+* [Translation](https://github.com/Sh4d0v/dbo3/wiki/Translation)
+   * [Special character support](https://github.com/Sh4d0v/dbo3/wiki/Special-character-support)
 
 # Events
 * [Introduction](https://github.com/Sh4d0v/dbo3/wiki/Events-Introduction)
