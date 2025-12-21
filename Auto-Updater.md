@@ -1,5 +1,7 @@
+> [!IMPORTANT]
+> This page needs to be updated
 ## Creating an Update
-Creating an update is done from the `Tools -> Package Update` menu at the top of the editor.
+Creating an update is done from the `Tools -> Package Update` menu at the top of the `Editor`.
 
 <img width="180" height="69" alt="image" src="https://github.com/user-attachments/assets/2ff8f129-e4e3-4b71-a7af-ed20befd726d" />
 
@@ -8,8 +10,14 @@ You can follow along with the instructions in [this clip](https://user-images.gi
 ### Packaging Instructions
 1. Create 3 directories.
    * one that is your `live` development environment that you will be using to generate this update
+      * this will be the directory that contains the client and editor that you use to modify and test your game
+      * this directory does not contain the update URL in the configuration file
    * one that is a clean `source` copy of the client and editor with their assets, but it does not contain any cache, temporary, log files, etc.
+      * this directory will contain the a `config.json` with the update URL
+      * it should contain the `Client.exe`, `Client.pdb`, `Editor.exe`, `Editor.pdb`, and your `resources` directory (which should not have mapcache.db)
    * one that is the `update` of the update generation process
+      * the first time you run the updater this will be empty
+      * NOTE: when you run the updater a second time, do not clear it out first, it will clear out unchanged files and leave only what you need to upload to your file host
 2. Click on `Tools -> Package Update`.
 3. On the first window, select the `source` directory that you created in step 1 that does contain the `config.json` with the update URL.
 4. On the second window, select the `update` directory that you created (or already had) in step 1.
