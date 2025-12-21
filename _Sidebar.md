@@ -28,7 +28,7 @@
 # Server
 * [Overview](https://github.com/Sh4d0v/dbo3/wiki/Server-Overview)
 * Setup server
-* Port Forwarding
+* [Port Forwarding](https://github.com/Sh4d0v/dbo3/wiki/Distribution#to-ensure-that-other-players-can-connect-several-conditions-must-be-met)
 * [Config file (config.json)](https://github.com/Sh4d0v/dbo3/wiki/Server-Config-file)
 * [Database](https://github.com/Sh4d0v/dbo3/wiki/Database)
 * [Creating New Packets](https://github.com/Sh4d0v/dbo3/wiki/Creating-New-Packets)
