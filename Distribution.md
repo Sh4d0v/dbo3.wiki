@@ -1,8 +1,8 @@
-# A small step towards playing together with friends
+## A small step towards playing together with friends
 
 Once you have a game in the works the you're going to want to share with friends. This will give you an overview of how to prepare your game for distribution and tell you which files you should send to your players.
 
-## Preparing
+### Preparing
 
 Before sending your game to someone you need to fill in your host ip address or domain and port in the `Client and Editor/Resources/Config.json` file.
 
@@ -43,7 +43,6 @@ If players are unable to connect to your server please [read this topic regardin
 
 <img width="224" height="71" alt="image" src="https://github.com/user-attachments/assets/9dd2572c-5b47-45ba-bceb-c57081866540" />
 
-
 ## Public IP address from your service provider
 
 > [!CAUTION]
@@ -52,5 +51,3 @@ If players are unable to connect to your server please [read this topic regardin
 > [!TIP]
 > 📗 If you are unable to run a public IP, you must use other solutions such as VPN or virtual local networks (Hamachi, Radmin, playit.gg, etc.).\
 > You can find these programs in the 🧰[List of Tools](https://github.com/Sh4d0v/dbo3/wiki/List-of-Tools#network-tools).
-
-
