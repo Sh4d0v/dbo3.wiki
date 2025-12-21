@@ -1,7 +1,11 @@
 # Random questions and answers
 
-<details>
- <summary>It's possible to change the sprite frame value?</summary>
+<details><summary>What language is this engine created with?</summary>C# + Monogame</details>
+<details><summary>Is there scripting support?</summary>No. Only the full source code is available.</details>
+<details><summary>How many players can play at the same time?</summary>We know of documented and stable situations where there were around 200 players online on the server. There was no opportunity to test this with a larger number.</details>
+<details><summary>How many maps, items, spells, classes, etc. can I create?</summary>Short answer: More than you'll ever need. Long answer: Potentially up to 2,147,483,647 of each. We don't think you will ever reach these limits - if you find any let us know!</details>
+
+<details><summary>It's possible to change the sprite frame value?</summary>
 
  * Open `Server -> Resources -> config.json` and change:
 ```json
