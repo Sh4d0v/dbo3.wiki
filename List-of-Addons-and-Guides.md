@@ -4,7 +4,7 @@
 
 Legend: `⚠️should be tested` `❔untested` `✅tested/stable`
 > Changes made for 0.7 will most likely work in 0.8. Sometimes they may need to be implemented manually due to possible incompatibility of .patch/diff files.
-## 🧩Addons/Mods:
+## 🪛Addons/Mods:
 
 |  | Name                         | Author      |
 |--|------------------------------|-------------|
@@ -19,9 +19,15 @@ Legend: `⚠️should be tested` `❔untested` `✅tested/stable`
 |🪛| `⚠️[0.6+]` [Open only one client per PC](https://www.ascensiongamedev.com/topic/5097-kash-shop-open-only-one-client-per-pc/) | [Kash Shop](https://kasplant.itch.io/) |
 |🧩| `❔[0.6/0.7+]` [Discord Button Mod](https://www.ascensiongamedev.com/topic/4835-discord-button-mod-updated-for-061243/) | [jcsnider](https://www.ascensiongamedev.com/profile/1-jcsnider/) |
 |🪛| `❔[0.6+]` [Direction Tapping Mod](https://www.ascensiongamedev.com/topic/4836-direction-tapping-mod/) | [jcsnider](https://www.ascensiongamedev.com/profile/1-jcsnider/) |
+|🪛| `❔[0.6+]` [Single Instance](https://kasplant.itch.io/kash-shop-single-instance) | [Kash Shop](https://kasplant.itch.io/) |
 
+## 🧩Plugins
+|  | Name                         | Author      |
+|--|------------------------------|-------------|
+|🧩| `❔[0.6+]` [Discord Rich Presence Plugin](https://blinkuz.itch.io/discord-rich-presence-plugin) | [Blinkuz](https://blinkuz.itch.io/) |
+|🧩| `❔[0.6+]` [Minimap Plugin](https://www.ascensiongamedev.com/topic/6171-client-development-branch-minimap-plugin/) | [Cheshire](https://www.ascensiongamedev.com/profile/717-cheshire/) |
 
-## 💵Paid mods
+## 💵Paid Mods
 
 |Buy| Name                         | Author      |
 |--|------------------------------|-------------|
@@ -35,6 +41,7 @@ Legend: `⚠️should be tested` `❔untested` `✅tested/stable`
 |📖| ✨[MMORPG Basics: Economic Design](https://www.ascensiongamedev.com/topic/822-mmorpg-basics-economic-design/) |
 |📖| ✨[MMORPG Basics: Planning](https://www.ascensiongamedev.com/topic/825-mmorpg-basics-planning/) |
 |📖| ✨[I Ran An Intersect Game For 3 Years - What I Learned](https://www.ascensiongamedev.com/topic/6666-i-ran-an-intersect-game-for-3-years-what-i-learned/) |
+|📖| [Discussion about why Intersect could not be used for Web or Mobile](https://www.ascensiongamedev.com/topic/4302-discussion-about-why-intersect-could-not-be-used-for-web-or-mobile/)
 |💭| [Unlock door with key](https://www.ascensiongamedev.com/topic/6993-unlock-door-with-key/) |
 |💭| [Beam Animation System](https://www.ascensiongamedev.com/topic/7026-beam-animation-system/?do=findComment&comment=57304) |
 |💭| [World Building](https://www.ascensiongamedev.com/topic/5897-tutorial-world-building/) |
@@ -46,6 +53,9 @@ Legend: `⚠️should be tested` `❔untested` `✅tested/stable`
 |💭| [Colored announcement ingame](https://www.ascensiongamedev.com/topic/4655-colored-announcement-ingame-easy-tutorial/) |
 |💭| [Making an Intro to your Game](https://www.ascensiongamedev.com/topic/3606-aog-making-an-intro-to-your-game-player-start/) |
 |💭| [Game Story Cutscene Intro System](https://www.ascensiongamedev.com/topic/3824-aog-game-story-cutscene-intro-system-one-off-play-for-new-characters/) |
+|💭| [Tutorial of Z-Dimensions](https://www.ascensiongamedev.com/topic/6725-tutorial-z-dimensions/) |
+|💭| [Step-by-Step Quest Creation Using Quest Editor](https://www.ascensiongamedev.com/topic/1860-tutorial-step-by-step-quest-creation-using-quest-editor/) |
+|💭| [How to make a complete cutscene quest](https://www.ascensiongamedev.com/topic/2678-quest-how-to-make-a-complete-cutscene-quest/) |
 
 ***
 > Also, check [Event System Examples and Guides](https://github.com/Sh4d0v/dbo3/wiki/Event-Systems:-Examples-and-Guides).
