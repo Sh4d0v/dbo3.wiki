@@ -33,6 +33,8 @@ Legend: `⚠️should be tested` `❔untested` `✅tested/stable`
 |--|------------------------------|-------------|
 |[🛒](https://boasfesta.itch.io/intersect-minimap-system)| `✅[0.7/0.8]`[Minimap for Intersect](https://www.ascensiongamedev.com/topic/6098-25-minimap-for-intersect-v071-and-more/) | [boasfesta](https://www.ascensiongamedev.com/profile/709-boasfesta/) |
 |[🛒](https://boasfesta.itch.io/animation-camera-shake)| `✅[0.7]` [Animation Camera Shake](https://boasfesta.itch.io/animation-camera-shake) | [boasfesta](https://www.ascensiongamedev.com/profile/709-boasfesta/) |
+|[🛒](https://erassus.itch.io/gui-modern-fantasy-for-intersect-engine/purchase)| `✅[0.7]` [GUI Modern Fantasy](https://erassus.itch.io/gui-modern-fantasy-for-intersect-engine) | [Erassus](https://erassus.itch.io/) |
+|[🛒](https://szablewskidex.itch.io/gui-sci-fi/purchase)| `❔[0.7]` [GUI Sci-Fi Intersect Engine Theme](https://szablewskidex.itch.io/gui-sci-fi) | [szablewskidex](https://szablewskidex.itch.io/) |
 
 ## 📚Guides:
 | | Name                         |
