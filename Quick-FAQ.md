@@ -72,7 +72,7 @@ You need to change the value of “Alignments”: “<value>”,
 <details>
 <summary>How to fix the position of the logo in the main menu at 2K and 4K resolutions?</summary>
 
-* Open `/resources/gui/layouts/menu/Logo.json`
+* Open `Client and Editor/resources/gui/layouts/menu/Logo.json`
 
 Change:\
   `"AlignmentTransform": "0,-180",`\
@@ -80,8 +80,19 @@ to:\
   `"AlignmentTransform": "0,0",`\
 
 and change:\
-  `"Alignments": "Center",`\
+`  "Alignments": "Center",`\
 to:\
-  `"Alignments": "CenterH",`
+`  "Alignments": "CenterH",`
+* Save
+</details>
+
+<details><summary>How do I place the HotBar at the bottom center?</summary>
+
+* Open `Client and Editor/resources/gui/layouts/game/HotBarWindow.json`
+
+Change:\
+`  "Alignments": "Top,Right",`\
+to:\
+`  "Alignments": "Center,Bottom",`
 * Save
 </details>
