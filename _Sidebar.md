@@ -89,7 +89,7 @@
 * [Configuration](https://github.com/Sh4d0v/dbo3/wiki/API-Configuration)
 * [Roles](https://github.com/Sh4d0v/dbo3/wiki/API-Roles)
 * Endpoints
-   * Authentication
+   * [Authentication](https://github.com/Sh4d0v/dbo3/wiki/API-Authentication)
    * Server Info
    * Users
    * Players
