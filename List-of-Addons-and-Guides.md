@@ -1,21 +1,42 @@
-# Addons:
+> [!WARNING]
+> This list is only a collection of ready-made links to external websites/stores and does not guarantee the functionality of these modifications.\
+> Their compatibility may not be confirmed and should be used with caution.
+
+Legend: `⚠️should be tested` `❔untested` `✅tested/stable`
+> Changes made for 0.7 will most likely work in 0.8. Sometimes they may need to be implemented manually due to possible incompatibility of .patch/diff files.
+## Addons/Mods:
 
 |  | Name                         | Author      |
 |--|------------------------------|-------------|
-|🖼️| [Customize Dropped Item Icons](https://www.ascensiongamedev.com/topic/6733-code-customize-dropped-item-icons/) | Smallio_Pro |
-|  |                              |             |
-|  |                              |             |
-|  |                              |             |
-|  |                              |             |
-|  |                              |             |
-|  |                              |             |
-|  |                              |             |
-|  |                              |             |
+|🖼️| `❔[0.7+]` [Customize Dropped Item Icons](https://www.ascensiongamedev.com/topic/6733-code-customize-dropped-item-icons/) | [Smallio_Pro](https://www.ascensiongamedev.com/profile/14415-smallio_pro/) |
+|🛡️| `⚠️[0.6]` [Chain Spells](https://www.ascensiongamedev.com/topic/5507-62-chain-spells/) | ? |
+|💰| `✅[0.7/0.8]` [Redeem Reward Code System](https://www.ascensiongamedev.com/topic/6650-free-redeem-reward-code-system/) | [boasfesta](https://www.ascensiongamedev.com/profile/709-boasfesta/) |
+|✨| `❔[0.7+]` [Experience Bonus Spell Effect](https://boasfesta.itch.io/experience-bonus-spell-effect) | [boasfesta](https://www.ascensiongamedev.com/profile/709-boasfesta/) |
+|🛡️| `⚠️[0.8]` [Faction/Nation System](https://www.ascensiongamedev.com/topic/6972-beta-8-sqlite-only-xenepherths-factionnation-system-for-intersect-engine/) | [Xiphoid](https://www.ascensiongamedev.com/profile/5261-xiphoid/) |
+|🧍‍♂️| `⚠️[0.6]` [Diagonal Movement](https://www.ascensiongamedev.com/topic/4908-diagonal-movement/) | [Shenmue](https://www.ascensiongamedev.com/profile/4694-shenmue/) |
+|🧍‍♂️| `❔[0.7+]` [Multiple Stat Point Allocation](https://www.ascensiongamedev.com/topic/6029-beta-7-multiple-stat-point-allocation/) | [AisenArvalis](https://www.ascensiongamedev.com/profile/5082-aisenarvalis/) |
+|🪛| `❔[0.6+]` [Startup Argument](https://kasplant.itch.io/kash-shop-startup-argument) | [Kash Shop](https://kasplant.itch.io/) |
+|🪛| `⚠️[0.6+]` [Open only one client per PC](https://www.ascensiongamedev.com/topic/5097-kash-shop-open-only-one-client-per-pc/) | [Kash Shop](https://kasplant.itch.io/) |
+|🧩| `❔[0.6/0.7+]` [Discord Button Mod](https://www.ascensiongamedev.com/topic/4835-discord-button-mod-updated-for-061243/) | [jcsnider](https://www.ascensiongamedev.com/profile/1-jcsnider/) |
+|🪛| `❔[0.6+]` [Direction Tapping Mod](https://www.ascensiongamedev.com/topic/4836-direction-tapping-mod/) | [jcsnider](https://www.ascensiongamedev.com/profile/1-jcsnider/) |
+|🪛| `❔[0.6+]` []() |  |
+|🪛| `❔[0.6+]` []() |  |
+|🪛| `❔[0.6+]` []() |  |
 
-🌍📦💰🛡️🧰💊🔊🎵🧩🖼️🔍
+🌍📦🧰💊🔊🎵🧩🖼️🔍
 
-# Guides:
-wip
+## 💵Paid mods
+
+|Buy| Name                         | Author      |
+|--|------------------------------|-------------|
+|[🛒](https://boasfesta.itch.io/intersect-minimap-system)| `✅[0.7/0.8]`[Minimap for Intersect](https://www.ascensiongamedev.com/topic/6098-25-minimap-for-intersect-v071-and-more/) | [boasfesta](https://www.ascensiongamedev.com/profile/709-boasfesta/) |
+|[🛒](https://boasfesta.itch.io/animation-camera-shake)| `✅[0.7]` [Animation Camera Shake](https://boasfesta.itch.io/animation-camera-shake) | [boasfesta](https://www.ascensiongamedev.com/profile/709-boasfesta/) |
+|🛒|                              |             |
+
+## Guides:
+| | Name                         |
+|--|------------------------------|
+|💭| [Unlock door with key](https://www.ascensiongamedev.com/topic/6993-unlock-door-with-key/) |
 
 ***
 > Also, check [Event System Examples and Guides](https://github.com/Sh4d0v/dbo3/wiki/Event-Systems:-Examples-and-Guides).
