@@ -22,7 +22,7 @@
 * [Compiling](https://github.com/Sh4d0v/dbo3/wiki/Compiling)
 * 📌 [List of add-ons & guides](https://github.com/Sh4d0v/dbo3/wiki/List-of-Addons-and-Guides)
 * 🛠️ [List of tools](https://github.com/Sh4d0v/dbo3/wiki/List-of-Tools)
-* 🎞️ [List of videos](https://github.com/Sh4d0v/dbo3/wiki/List-of-Videos)
+* 🎞️ List of videos
 
 # Server
 * [Overview](https://github.com/Sh4d0v/dbo3/wiki/Server-Overview)
