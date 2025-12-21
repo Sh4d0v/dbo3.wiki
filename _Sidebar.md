@@ -45,7 +45,7 @@
 * Editor functionality
    * Animations
    * Classes
-   * Conditions
+   * [Conditions](https://github.com/Sh4d0v/dbo3/wiki/Editor-Conditions)
    * Items
    * Mapping
    * Npcs
