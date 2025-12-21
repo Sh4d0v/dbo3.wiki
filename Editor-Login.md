@@ -9,3 +9,5 @@ After launching the Editor, make sure that it has connected to the server correc
 <img width="551" height="317" alt="image" src="https://github.com/user-attachments/assets/194ef3c0-4b5a-4470-a65e-74aed90eae8f" />
 
 Enter your login details and click `Login`.
+
+After a moment, the `Editor` will launch and be ready to use.
