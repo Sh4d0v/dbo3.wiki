@@ -22,5 +22,4 @@
 `
 * 📗 [Building a Massively Multiplayer Online Role - playing games in small scale](https://www.theseus.fi/bitstream/handle/10024/4354/Nevalainen_Timo.pdf;jsessionid=207236E03296150AA6D903737A51EFD2?sequence=1) `Timo Nevalainen`
 * 📕 [Introduction to Server Side Emulation](https://cellframework.sourceforge.net/uploads/Introduction%20to%20Server%20Side%20Emulation.pdf) `Corillian`
-* 📙 
-* 📘 
+* 📙 [More guides here...](https://github.com/Sh4d0v/dbo3/wiki/List-of-Addons-and-Guides#guides)
