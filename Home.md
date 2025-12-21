@@ -8,8 +8,14 @@
 [![Visit us at https://ascensiongamedev.com](https://img.shields.io/badge/Community-Ascension%20Game%20Dev-orange)](https://ascensiongamedev.com)
 [![Join the chat at https://discord.gg/Ggt3KJV](https://img.shields.io/discord/363106200243535872?color=%237289DA&label=Discord&logoColor=white)](https://discord.gg/Ggt3KJV)
 
+Intersect Engine Setup Guide
+
 > [!IMPORTANT]
 > This wiki page is not official documentation, but a collection of all information/help related to the Intersect Engine.
+
+### Other Setup Guides
+* 🟢 [**Intersect Engine Setup Guide: Using Rider IDE, Git, and .NET SDK to Compile your own build**](https://github.com/Arufonsu/Intersect-Guides/blob/main/Rider.md) by [`Arufonsu`](https://github.com/Arufonsu/)
+
 ### Other resources
 * 🟡 [**Intersect-Assets**](https://github.com/AscensionGameDev/Intersect-Assets)
    * A complete collection of sprites, tilesets, animations, interface elements, sounds, music, tools and more for creating free 2d mmorpgs using the Intersect game engine.
