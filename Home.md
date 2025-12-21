@@ -22,7 +22,7 @@ Intersect Engine Setup Guide
 * ⚪ [**Intersect-Documentation**](https://github.com/AscensionGameDev/Intersect-Documentation)
    * Official repository for Intersect engine documentation.
 
-### Useful reading about creating online games/servers
+### Useful reading about general creating online games/servers
 * 📙 [Why I hate most of WoW private servers](https://github.com/FrancescoBorzi/why-I-hate-wow-private-servers/blob/master/ENGLISH.md) `Francesco Borzi' aka Shin`
 * 📘 [Exploiting Game Engines For Fun & Profit](https://revuln.com/files/Ferrante_Auriemma_Exploiting_Game_Engines.pdf) `Luigi Auriemma & Donato Ferrante
 `
