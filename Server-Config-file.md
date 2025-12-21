@@ -127,7 +127,7 @@
 
 ## SMTP
 
-### See [Passwords](./advanced/passwords)
+### See [Passwords](https://github.com/Sh4d0v/dbo3/wiki/Passwords)
 
 | Name        | Type    | Example                      | Description                                                                   |
 | ----------- | ------- | ---------------------------- | ----------------------------------------------------------------------------- |
