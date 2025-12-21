@@ -56,7 +56,7 @@
    * Variables
    * [Time (Day & Night)](https://github.com/Sh4d0v/dbo3/wiki/Game-Time)
    * World / Map Design
-* Z-Dimensions
+* [Z-Dimensions](https://github.com/Sh4d0v/dbo3/wiki/Z-Dimensions)
 * Map & Tile Sizes
 
 # Client
