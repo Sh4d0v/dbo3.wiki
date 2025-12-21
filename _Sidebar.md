@@ -84,10 +84,10 @@
 * [Upgrading](https://github.com/Sh4d0v/dbo3/wiki/Upgrading)
 
 # API Reference
-* [Introduction](https://github.com/Sh4d0v/dbo3/wiki/API_Introduction)
-* [Getting Started](https://github.com/Sh4d0v/dbo3/wiki/API_Getting_Started)
-* [Configuration](https://github.com/Sh4d0v/dbo3/wiki/API_Configuration)
-* [Roles](https://github.com/Sh4d0v/dbo3/wiki/API_Roles)
+* [Introduction](https://github.com/Sh4d0v/dbo3/wiki/API-Introduction)
+* [Getting Started](https://github.com/Sh4d0v/dbo3/wiki/API-Getting-Started)
+* [Configuration](https://github.com/Sh4d0v/dbo3/wiki/API-Configuration)
+* [Roles](https://github.com/Sh4d0v/dbo3/wiki/API-Roles)
 * Endpoints
    * Authentication
    * Server Info
