@@ -14,7 +14,7 @@ Intersect Engine Setup Guide
 > This wiki page is not official documentation, but a collection of all information/help related to the Intersect Engine.
 
 ### Other Setup Guides
-* 🟢 [**Intersect Engine Setup Guide: Using Rider IDE, Git, and .NET SDK to Compile your own build**](https://github.com/Arufonsu/Intersect-Guides/blob/main/Rider.md) by [`Arufonsu`](https://github.com/Arufonsu/)
+* 🟢 [**Intersect Engine Setup Guide: Using Rider IDE, Git, and .NET SDK to Compile your own build**](https://github.com/Arufonsu/Intersect-Guides/blob/main/Rider.md) by [`Arufonsu`](https://github.com/Arufonsu/) [`🇪🇸 version`](https://github.com/Arufonsu/Intersect-Guides/blob/main/Rider_ES.md)
 
 ### Other resources
 * 🟡 [**Intersect-Assets**](https://github.com/AscensionGameDev/Intersect-Assets)
