@@ -27,7 +27,7 @@
 
 # Server
 * [Overview](https://github.com/Sh4d0v/dbo3/wiki/Server-Overview)
-* Setup server
+* [Setup Server](https://github.com/Sh4d0v/dbo3/wiki/Server-Setup)
 * [Port Forwarding](https://github.com/Sh4d0v/dbo3/wiki/Distribution#to-ensure-that-other-players-can-connect-several-conditions-must-be-met)
 * [Config file (config.json)](https://github.com/Sh4d0v/dbo3/wiki/Server-Config-file)
 * [Database](https://github.com/Sh4d0v/dbo3/wiki/Database)
