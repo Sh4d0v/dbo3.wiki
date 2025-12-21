@@ -39,7 +39,7 @@
 
 # Editor
 * [Overview](https://github.com/Sh4d0v/dbo3/wiki/Editor-Overview)
-* Editor Login
+* [Editor Login](https://github.com/Sh4d0v/dbo3/wiki/Editor-Login)
 * [Editor & Client config file](https://github.com/Sh4d0v/dbo3/wiki/Editor-and-Client-Config-file)
 * Editor functionality
    * Animations
