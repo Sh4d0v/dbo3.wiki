@@ -4,7 +4,7 @@
 
 Legend: `⚠️should be tested` `❔untested` `✅tested/stable`
 > Changes made for 0.7 will most likely work in 0.8. Sometimes they may need to be implemented manually due to possible incompatibility of .patch/diff files.
-## Addons/Mods:
+## 🧩Addons/Mods:
 
 |  | Name                         | Author      |
 |--|------------------------------|-------------|
@@ -19,11 +19,7 @@ Legend: `⚠️should be tested` `❔untested` `✅tested/stable`
 |🪛| `⚠️[0.6+]` [Open only one client per PC](https://www.ascensiongamedev.com/topic/5097-kash-shop-open-only-one-client-per-pc/) | [Kash Shop](https://kasplant.itch.io/) |
 |🧩| `❔[0.6/0.7+]` [Discord Button Mod](https://www.ascensiongamedev.com/topic/4835-discord-button-mod-updated-for-061243/) | [jcsnider](https://www.ascensiongamedev.com/profile/1-jcsnider/) |
 |🪛| `❔[0.6+]` [Direction Tapping Mod](https://www.ascensiongamedev.com/topic/4836-direction-tapping-mod/) | [jcsnider](https://www.ascensiongamedev.com/profile/1-jcsnider/) |
-|🪛| `❔[0.6+]` []() |  |
-|🪛| `❔[0.6+]` []() |  |
-|🪛| `❔[0.6+]` []() |  |
 
-🌍📦🧰💊🔊🎵🧩🖼️🔍
 
 ## 💵Paid mods
 
@@ -31,14 +27,14 @@ Legend: `⚠️should be tested` `❔untested` `✅tested/stable`
 |--|------------------------------|-------------|
 |[🛒](https://boasfesta.itch.io/intersect-minimap-system)| `✅[0.7/0.8]`[Minimap for Intersect](https://www.ascensiongamedev.com/topic/6098-25-minimap-for-intersect-v071-and-more/) | [boasfesta](https://www.ascensiongamedev.com/profile/709-boasfesta/) |
 |[🛒](https://boasfesta.itch.io/animation-camera-shake)| `✅[0.7]` [Animation Camera Shake](https://boasfesta.itch.io/animation-camera-shake) | [boasfesta](https://www.ascensiongamedev.com/profile/709-boasfesta/) |
-|🛒|                              |             |
 
-## Guides:
+## 📚Guides:
 | | Name                         |
 |--|------------------------------|
-|📖| []() |
-|📖| []() |
-|📖| []() |
+|📖| ✨[A guide to not quitting development on your game](https://www.ascensiongamedev.com/topic/3537-a-guide-to-not-quitting-development-on-your-game/) |
+|📖| ✨[MMORPG Basics: Economic Design](https://www.ascensiongamedev.com/topic/822-mmorpg-basics-economic-design/) |
+|📖| ✨[MMORPG Basics: Planning](https://www.ascensiongamedev.com/topic/825-mmorpg-basics-planning/) |
+|📖| ✨[I Ran An Intersect Game For 3 Years - What I Learned](https://www.ascensiongamedev.com/topic/6666-i-ran-an-intersect-game-for-3-years-what-i-learned/) |
 |💭| [Unlock door with key](https://www.ascensiongamedev.com/topic/6993-unlock-door-with-key/) |
 |💭| [Beam Animation System](https://www.ascensiongamedev.com/topic/7026-beam-animation-system/?do=findComment&comment=57304) |
 |💭| [World Building](https://www.ascensiongamedev.com/topic/5897-tutorial-world-building/) |
@@ -50,9 +46,6 @@ Legend: `⚠️should be tested` `❔untested` `✅tested/stable`
 |💭| [Colored announcement ingame](https://www.ascensiongamedev.com/topic/4655-colored-announcement-ingame-easy-tutorial/) |
 |💭| [Making an Intro to your Game](https://www.ascensiongamedev.com/topic/3606-aog-making-an-intro-to-your-game-player-start/) |
 |💭| [Game Story Cutscene Intro System](https://www.ascensiongamedev.com/topic/3824-aog-game-story-cutscene-intro-system-one-off-play-for-new-characters/) |
-|💭| []() |
-|💭| []() |
-|💭| []() |
 
 ***
 > Also, check [Event System Examples and Guides](https://github.com/Sh4d0v/dbo3/wiki/Event-Systems:-Examples-and-Guides).
