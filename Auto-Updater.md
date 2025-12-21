@@ -2,6 +2,7 @@
 Creating an update is done from the `Tools -> Package Update` menu at the top of the editor.
 
 <img width="180" height="69" alt="image" src="https://github.com/user-attachments/assets/2ff8f129-e4e3-4b71-a7af-ed20befd726d" />
+
 You can follow along with the instructions in [this clip](https://user-images.githubusercontent.com/1476550/222871468-e0a0c1ef-c4ba-44f9-a685-a9037b3cc0c8.mp4), or follow the [packaging instructions below](https://github.com/Sh4d0v/dbo3/wiki/Auto-Updater#packaging-instructions)
 
 ### Packaging Instructions
@@ -12,7 +13,7 @@ You can follow along with the instructions in [this clip](https://user-images.gi
 2. Click on `Tools -> Package Update`.
 3. On the first window, select the `source` directory that you created in step 1 that does contain the `config.json` with the update URL.
 4. On the second window, select the `update` directory that you created (or already had) in step 1.
-5. Once the update is complete, [upload all of the files in your “update” directory to your file host](https://docs.freemmorpgmaker.com/en-US/deploy/updater/#uploading)
+5. Once the update is complete, [upload all of the files in your “update” directory to your file host](https://github.com/Sh4d0v/dbo3/wiki/Auto-Updater#uploading)
 
 ## Uploading
 Use FTP or your file transfer program of choice to upload the contents in your update folder to your web host.
